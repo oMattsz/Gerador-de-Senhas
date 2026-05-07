@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#4caf50">
+
+    <title>Gerador de Senhas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="icon" href="icon.png">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Gerador de Senhas</h1>
+
+        <label>Tamanho da senha</label>
+        <input type="number" id="tamanho">
+
+        <label>Palavra base</label>
+        <input type="text" id="base">
+
+        <label>Letras</label>
+        <input type="text" id="letras">
+
+        <label>Números</label>
+        <input type="text" id="numeros">
+
+        <label>Símbolos</label>
+        <input type="text" id="simbolos">
+
+        <button onclick="gerarSenha()">
+            Gerar Senha
+        </button>
+
+        <div class="resultado">
+
+            <p id="resultado"></p>
+
+            <button onclick="copiarSenha()">
+                Copiar Senha
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
